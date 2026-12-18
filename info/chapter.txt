@@ -23,7 +23,6 @@ So laggy! (feat. Uzumaki)
 Retribution ~ Cycle of Redemption ~ 
 雪降り ~雪が降っている~
 Helios
-Frozen Heart
 Alice in a xxxxxxxx
 宇宙残骸少女 (Cosmic Dusty Girl)
 Swing Skip Drop
@@ -242,6 +241,12 @@ NightTheater
 Ramification
 Der Richter
 ATHAZA
+
+*Rizline
+Frozen Heart
+Written Lines
+Pierrot Fixer
+Never Say Goodbye
 
 *vivid/stasis
 Fixations Toward the Stars

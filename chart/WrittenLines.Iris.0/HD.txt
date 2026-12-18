@@ -1,0 +1,10 @@
+#
+Name: Written Lines
+Path: WrittenLines.Iris.0
+Song: music.wav
+Picture: illustration.png
+Chart: HD.json
+Level: HD Lv.9.5
+Composer: Iris
+Illustrator: 山山奇 (Jimwaz modified)
+Charter: Su1fuR

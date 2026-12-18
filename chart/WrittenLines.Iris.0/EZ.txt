@@ -1,0 +1,10 @@
+#
+Name: Written Lines
+Path: WrittenLines.Iris.0
+Song: music.wav
+Picture: illustration.png
+Chart: EZ.json
+Level: EZ Lv.4.5
+Composer: Iris
+Illustrator: 山山奇 (Jimwaz modified)
+Charter: Akko

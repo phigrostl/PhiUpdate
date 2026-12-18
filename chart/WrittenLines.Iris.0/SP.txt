@@ -1,0 +1,6 @@
+#
+Path: WrittenLines.Iris.0
+Song: music.wav
+Picture: illustration.png
+Chart: SP.json
+Level: SP Lv.?

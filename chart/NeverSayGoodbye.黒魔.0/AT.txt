@@ -1,0 +1,10 @@
+#
+Name: Never Say Goodbye
+Path: NeverSayGoodbye.黒魔.0
+Song: music.wav
+Picture: illustration.png
+Chart: AT.json
+Level: AT Lv.17.4
+Composer: 黒魔
+Illustrator: 山山奇 feat. Jimwaz (Ctymax modified)
+Charter: Colorful Memories

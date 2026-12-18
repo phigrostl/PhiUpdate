@@ -1,0 +1,10 @@
+#
+Name: Written Lines
+Path: WrittenLines.Iris.0
+Song: music.wav
+Picture: illustration.png
+Chart: IN.json
+Level: IN Lv.14.7
+Composer: Iris
+Illustrator: 山山奇 (Jimwaz modified)
+Charter: Skuwo & Barbarianerman
